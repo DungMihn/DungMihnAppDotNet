@@ -1,0 +1,14 @@
+C:\Users\ADMIN\source\repos\ConsoleApplicantion1\bin\Debug\net8.0\ConsoleApplicantion1.exe
+C:\Users\ADMIN\source\repos\ConsoleApplicantion1\bin\Debug\net8.0\ConsoleApplicantion1.deps.json
+C:\Users\ADMIN\source\repos\ConsoleApplicantion1\bin\Debug\net8.0\ConsoleApplicantion1.runtimeconfig.json
+C:\Users\ADMIN\source\repos\ConsoleApplicantion1\bin\Debug\net8.0\ConsoleApplicantion1.dll
+C:\Users\ADMIN\source\repos\ConsoleApplicantion1\bin\Debug\net8.0\ConsoleApplicantion1.pdb
+C:\Users\ADMIN\source\repos\ConsoleApplicantion1\obj\Debug\net8.0\ConsoleApplicantion1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\source\repos\ConsoleApplicantion1\obj\Debug\net8.0\ConsoleApplicantion1.AssemblyInfoInputs.cache
+C:\Users\ADMIN\source\repos\ConsoleApplicantion1\obj\Debug\net8.0\ConsoleApplicantion1.AssemblyInfo.cs
+C:\Users\ADMIN\source\repos\ConsoleApplicantion1\obj\Debug\net8.0\ConsoleApplicantion1.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\ConsoleApplicantion1\obj\Debug\net8.0\ConsoleApplicantion1.dll
+C:\Users\ADMIN\source\repos\ConsoleApplicantion1\obj\Debug\net8.0\refint\ConsoleApplicantion1.dll
+C:\Users\ADMIN\source\repos\ConsoleApplicantion1\obj\Debug\net8.0\ConsoleApplicantion1.pdb
+C:\Users\ADMIN\source\repos\ConsoleApplicantion1\obj\Debug\net8.0\ConsoleApplicantion1.genruntimeconfig.cache
+C:\Users\ADMIN\source\repos\ConsoleApplicantion1\obj\Debug\net8.0\ref\ConsoleApplicantion1.dll

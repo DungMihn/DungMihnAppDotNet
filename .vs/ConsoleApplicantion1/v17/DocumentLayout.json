@@ -1,0 +1,419 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\models\\questions\\multiplechoicequestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:models\\questions\\multiplechoicequestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\models\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:models\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\persistence\\resultcomparer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:persistence\\resultcomparer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\persistence\\resultstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:persistence\\resultstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\bank\\questionbank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:bank\\questionbank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\bank\\examblueprint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:bank\\examblueprint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\consoleapplicantion1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:consoleapplicantion1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\persistence\\examfileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:persistence\\examfileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\persistence\\examdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:persistence\\examdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\models\\essaygradingresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:models\\essaygradingresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\models\\services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:models\\services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\models\\services\\statisticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:models\\services\\statisticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\models\\services\\timerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:models\\services\\timerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\models\\questionresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:models\\questionresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\models\\examresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:models\\examresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\models\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:models\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\models\\services\\igeminigradingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:models\\services\\igeminigradingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\models\\questions\\essayquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:models\\questions\\essayquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\models\\services\\fakegeminigradingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:models\\services\\fakegeminigradingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\models\\questions\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:models\\questions\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\models\\questions\\shortanswerquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:models\\questions\\shortanswerquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|c:\\users\\admin\\source\\repos\\consoleapplicantion1\\models\\questions\\truefalsequestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5622E93B-64FD-4CE2-8044-8542A7C62397}|ConsoleApplicantion1.csproj|solutionrelative:models\\questions\\truefalsequestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ResultComparer.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Persistence\\ResultComparer.cs",
+              "RelativeDocumentMoniker": "Persistence\\ResultComparer.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Persistence\\ResultComparer.cs",
+              "RelativeToolTip": "Persistence\\ResultComparer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T17:48:32.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ResultStore.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Persistence\\ResultStore.cs",
+              "RelativeDocumentMoniker": "Persistence\\ResultStore.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Persistence\\ResultStore.cs",
+              "RelativeToolTip": "Persistence\\ResultStore.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T17:47:59.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QuestionBank.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Bank\\QuestionBank.cs",
+              "RelativeDocumentMoniker": "Bank\\QuestionBank.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Bank\\QuestionBank.cs",
+              "RelativeToolTip": "Bank\\QuestionBank.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwGwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T17:30:17.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ExamBlueprint.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Bank\\ExamBlueprint.cs",
+              "RelativeDocumentMoniker": "Bank\\ExamBlueprint.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Bank\\ExamBlueprint.cs",
+              "RelativeToolTip": "Bank\\ExamBlueprint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T17:28:51.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExamFileService.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Persistence\\ExamFileService.cs",
+              "RelativeDocumentMoniker": "Persistence\\ExamFileService.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Persistence\\ExamFileService.cs",
+              "RelativeToolTip": "Persistence\\ExamFileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T13:34:05.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExamDto.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Persistence\\ExamDto.cs",
+              "RelativeDocumentMoniker": "Persistence\\ExamDto.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Persistence\\ExamDto.cs",
+              "RelativeToolTip": "Persistence\\ExamDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwBYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T13:33:45.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReviewService.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Services\\ReviewService.cs",
+              "RelativeDocumentMoniker": "Models\\Services\\ReviewService.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Services\\ReviewService.cs",
+              "RelativeToolTip": "Models\\Services\\ReviewService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T12:03:03.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StatisticsService.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Services\\StatisticsService.cs",
+              "RelativeDocumentMoniker": "Models\\Services\\StatisticsService.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Services\\StatisticsService.cs",
+              "RelativeToolTip": "Models\\Services\\StatisticsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T11:57:14.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Exam.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Exam.cs",
+              "RelativeDocumentMoniker": "Models\\Exam.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Exam.cs",
+              "RelativeToolTip": "Models\\Exam.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAUwEIBAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T11:50:43.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEABAAAAAAAAAAAUwFIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:00:57.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MultipleChoiceQuestion.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Questions\\MultipleChoiceQuestion.cs",
+              "RelativeDocumentMoniker": "Models\\Questions\\MultipleChoiceQuestion.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Questions\\MultipleChoiceQuestion.cs",
+              "RelativeToolTip": "Models\\Questions\\MultipleChoiceQuestion.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAUwDQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T10:32:57.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TimerService.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Services\\TimerService.cs",
+              "RelativeDocumentMoniker": "Models\\Services\\TimerService.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Services\\TimerService.cs",
+              "RelativeToolTip": "Models\\Services\\TimerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T11:56:39.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "QuestionResult.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\QuestionResult.cs",
+              "RelativeDocumentMoniker": "Models\\QuestionResult.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\QuestionResult.cs",
+              "RelativeToolTip": "Models\\QuestionResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T11:49:44.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ExamResult.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\ExamResult.cs",
+              "RelativeDocumentMoniker": "Models\\ExamResult.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\ExamResult.cs",
+              "RelativeToolTip": "Models\\ExamResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T11:50:09.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ConsoleApplicantion1",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\ConsoleApplicantion1.csproj",
+              "RelativeDocumentMoniker": "ConsoleApplicantion1.csproj",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\ConsoleApplicantion1.csproj",
+              "RelativeToolTip": "ConsoleApplicantion1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-10T10:43:02.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "Models\\Services\\ReportService.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Services\\ReportService.cs",
+              "RelativeToolTip": "Models\\Services\\ReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T11:56:58.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IGeminiGradingService.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Services\\IGeminiGradingService.cs",
+              "RelativeDocumentMoniker": "Models\\Services\\IGeminiGradingService.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Services\\IGeminiGradingService.cs",
+              "RelativeToolTip": "Models\\Services\\IGeminiGradingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T11:34:56.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EssayGradingResult.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\EssayGradingResult.cs",
+              "RelativeDocumentMoniker": "Models\\EssayGradingResult.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\EssayGradingResult.cs",
+              "RelativeToolTip": "Models\\EssayGradingResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T11:33:26.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EssayQuestion.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Questions\\EssayQuestion.cs",
+              "RelativeDocumentMoniker": "Models\\Questions\\EssayQuestion.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Questions\\EssayQuestion.cs",
+              "RelativeToolTip": "Models\\Questions\\EssayQuestion.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAAwFIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T11:35:56.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FakeGeminiGradingService.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Services\\FakeGeminiGradingService.cs",
+              "RelativeDocumentMoniker": "Models\\Services\\FakeGeminiGradingService.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Services\\FakeGeminiGradingService.cs",
+              "RelativeToolTip": "Models\\Services\\FakeGeminiGradingService.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAgwEQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T11:35:28.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ShortAnswerQuestion.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Questions\\ShortAnswerQuestion.cs",
+              "RelativeDocumentMoniker": "Models\\Questions\\ShortAnswerQuestion.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Questions\\ShortAnswerQuestion.cs",
+              "RelativeToolTip": "Models\\Questions\\ShortAnswerQuestion.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAuwBAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T10:35:09.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TrueFalseQuestion.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Questions\\TrueFalseQuestion.cs",
+              "RelativeDocumentMoniker": "Models\\Questions\\TrueFalseQuestion.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Questions\\TrueFalseQuestion.cs",
+              "RelativeToolTip": "Models\\Questions\\TrueFalseQuestion.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAowBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:42:47.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Question.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Questions\\Question.cs",
+              "RelativeDocumentMoniker": "Models\\Questions\\Question.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\ConsoleApplicantion1\\Models\\Questions\\Question.cs",
+              "RelativeToolTip": "Models\\Questions\\Question.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T12:40:19.681Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
